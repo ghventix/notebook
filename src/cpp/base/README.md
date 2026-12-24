@@ -130,13 +130,13 @@ gcc --version
 
 新版VScode第一次运行时选择第一项即可自动生成相关的 `tasks.json` 配置文件:
 
-![](https://image.ventix.top/img02/20250420182213187.png)
+![](https://image.2028598.xyz/img02/20250420182213187.png)
 
 后续可直接运行或 debug 调试:
 
-![](https://image.ventix.top/img02/20250420182359299.png)
+![](https://image.2028598.xyz/img02/20250420182359299.png)
 
-![](https://image.ventix.top/img02/20250420182556669.png)
+![](https://image.2028598.xyz/img02/20250420182556669.png)
 
 ---
 

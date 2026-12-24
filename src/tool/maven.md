@@ -44,7 +44,7 @@ Windows下Maven环境变量设置（可以通过PowerShell命令设置）：
   [System.Environment]::SetEnvironmentVariable("Path", $newPath, "Machine")
   ```
 
-![](https://image.ventix.top/img01/202101101658038.png)
+![](https://image.2028598.xyz/img01/202101101658038.png)
 
 `JAVA_HOME`参照：[JDK环境变量](/notebook/java/syntax/before/env.html#安装jdk)
 
@@ -121,7 +121,7 @@ mvn -version
 
 IDEA中的maven配置：
 
-![](https://image.ventix.top/img01/202101101700833.png)
+![](https://image.2028598.xyz/img01/202101101700833.png)
 
 
 
@@ -146,7 +146,7 @@ IDEA可以便捷的创建一个maven项目，但一个普通的java项目也可�
 ::: info 普通的java项目也可以升级为maven项目
 操作步骤：先创建一个java普通项目、再创建maven项目所需的目录结构和 pom.xml 文件
 
-![](https://image.ventix.top/img01/202101101702610.png)
+![](https://image.2028598.xyz/img01/202101101702610.png)
 
 
 完善pom.xml文件：
@@ -169,13 +169,13 @@ IDEA可以便捷的创建一个maven项目，但一个普通的java项目也可�
 
 此时，maven项目已经创建完成了，可以执行maven命令试试：
 
-![](https://image.ventix.top/img01/202101101703527.png)
+![](https://image.2028598.xyz/img01/202101101703527.png)
 
 <br/>
 
 但此时IDEA还不能识别为maven项目，需要标记以下：
 
-![](https://image.ventix.top/img01/202101101704539.png)
+![](https://image.2028598.xyz/img01/202101101704539.png)
 :::
 
 
@@ -547,7 +547,7 @@ maven默认就有 声明有限原则 和 就近原则，如下：
 
 **1. 声明优先原则** 
 
-![](https://image.ventix.top/img01/202101101706126.png)
+![](https://image.2028598.xyz/img01/202101101706126.png)
 
 如上图所示，spring-beans和spring-core两个包生效的是声明在前面的一个版本
 
@@ -559,9 +559,9 @@ maven默认就有 声明有限原则 和 就近原则，如下：
 
 就近原则是指，谁依赖传递的次数越少，以谁为准
 
-![](https://image.ventix.top/img01/202101101707716.png)
+![](https://image.2028598.xyz/img01/202101101707716.png)
 
-![](https://image.ventix.top/img01/202101101707587.png)
+![](https://image.2028598.xyz/img01/202101101707587.png)
 
 
 

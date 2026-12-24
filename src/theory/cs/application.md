@@ -21,7 +21,7 @@ shortTitle: 应用层
 
 域名解析：把域名字符转换成ip地址
 
-![](https://image.ventix.top/java/image-20220406223751075.png)
+![](https://image.2028598.xyz/java/image-20220406223751075.png)
 
 其中有一个常识性知识：`127.0.0.1` ,  `localhost` 永远指向的是本机
 

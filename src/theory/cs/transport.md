@@ -65,7 +65,7 @@ lsof -i -P | grep 3306
 
 TCP数据报（TCP段）由首部和数据两部分组成。首部长度为20字节（无选项时），最大长度为60字节（含选项）。
 
-![](https://image.ventix.top/img02/20220210151434121.png)
+![](https://image.2028598.xyz/img02/20220210151434121.png)
 
 注意：<span style="color:red">TCP并不以报文段为单位来编号，而是对每个字节进行编号。这意味着每一个发送出去的字节都有一个唯一的序列号</span>
 
@@ -125,7 +125,7 @@ TCP连接的状态包括： `CLOSED`（关闭）、`LISTEN`（监听）、`SYN_S
 
 注：在下面建立连接的描述过程中，SYN、ACK指的是标志位（Flag bits），而序列号（Sequence Number）和确认号（Acknowledgment Number）则是具体的32位数值字段，为了简洁常记作：序列号`seq` 和 确认号 `ack`
 
-![](https://image.ventix.top/img02/20230210190206103.png)
+![](https://image.2028598.xyz/img02/20230210190206103.png)
 
 ::: important TCP建立连接的过程（三次握手）
 
@@ -172,7 +172,7 @@ TCP连接的状态包括： `CLOSED`（关闭）、`LISTEN`（监听）、`SYN_S
 
 理论上客户端和服务器都可以发起主动关闭，但是更多的情况下是客户端主动发起
 
-![](https://image.ventix.top/img02/20230210232822520.png)
+![](https://image.2028598.xyz/img02/20230210232822520.png)
 
 
 ::: info 四次挥手（Four-Way Handshake）
@@ -320,7 +320,7 @@ Retransmission Timeout (RTO)：重传超时时间，由TCP根据网络状况动�
 
 发送窗口可分为四个区：
 
-![](https://image.ventix.top/img02/20230212153639272.png)
+![](https://image.2028598.xyz/img02/20230212153639272.png)
 
 滑动机制：发送方维护一个发送窗口（其中包含已经发送但尚未被确认的数据包），发送方可以在不等待确认的情况下继续发送新的数据包，直到发送窗口填满。随着接收方ACK确认，窗口右移，释放空间发送新数据
 
@@ -433,7 +433,7 @@ UDP（User Datagram Protocol，用户数据报协议）是一种无连接的、�
 
 一个UDP数据报由两部分组成：**头部（Header）**和**数据（Data）**。UDP头部非常简单，固定8个字节（64位），这使得它比TCP更轻量级
 
-![](https://image.ventix.top/img02/20220211171658238.png)
+![](https://image.2028598.xyz/img02/20220211171658238.png)
 
 1. <span style="color:orange">源端口号（Source Port, 16 bits）</span>：标识发送该UDP数据报的应用程序端口。在客户端发起请求时会使用随机分配的高编号端口。
 
@@ -466,7 +466,7 @@ UDP（User Datagram Protocol，用户数据报协议）是一种无连接的、�
 
 伪首部由以下字段组成，共12字节：
 
-![](https://image.ventix.top/img02/20220211171710524.png)
+![](https://image.2028598.xyz/img02/20220211171710524.png)
 
 1. **Source IP Address（源IP地址）**： 32位，表示IP数据报的源IP地址
 2. **Destination IP Address（目标IP地址）**： 32位，表示IP数据报的目标IP地址

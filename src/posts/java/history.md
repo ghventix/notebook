@@ -15,7 +15,7 @@ order: 5
 
 ### 1. Java的起源
 
-![](https://image.ventix.top/java/2941416182408.png)
+![](https://image.2028598.xyz/java/2941416182408.png)
 
 ### 2. JDK1-7
 
@@ -122,7 +122,7 @@ Oracle收购Sun是Java发展历史上一道明显的分界线。在Sun掌舵的�
 
 ​    假设我们现在需要开发一个最简单的java程序（以HelloWorld为例），那么就需要了解java程序的运行过程：
 
-![](https://image.ventix.top/java/image-20220214223232988.png)
+![](https://image.2028598.xyz/java/image-20220214223232988.png)
 
 ### 1. JDK和JVM
 
@@ -156,7 +156,7 @@ public class HelloWorld {
 }
 ```
 
-![](https://image.ventix.top/java/image-20210930214733019.png)
+![](https://image.2028598.xyz/java/image-20210930214733019.png)
 
 ## 三 Eclipse
 
@@ -164,13 +164,13 @@ public class HelloWorld {
 
 1. 官网下载地址：https://www.eclipse.org/downloads/packages/ （该地址直接到下载界面，如下：）
 
-![](https://image.ventix.top/java/image-20210930215702909-16448449150812.png)
+![](https://image.2028598.xyz/java/image-20210930215702909-16448449150812.png)
 
 2. 安装： 解压即可
 
 ### 2. 创建 Java 工程
 
-![](https://image.ventix.top/java/image-20210930220715630-16448449022921.png)
+![](https://image.2028598.xyz/java/image-20210930220715630-16448449022921.png)
 
 写个Demo试试：
 
@@ -194,11 +194,11 @@ public class ShutdownDemo {
 .ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789
 ```
 
-![](https://image.ventix.top/java/image-20210930222024886-16448449293303.png)
+![](https://image.2028598.xyz/java/image-20210930222024886-16448449293303.png)
 
 如需要键入输出语句时：
 
-![](https://image.ventix.top/java/image-20210930222252395.png)
+![](https://image.2028598.xyz/java/image-20210930222252395.png)
 
 ### 4. 全局永久UTF-8
 

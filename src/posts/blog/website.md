@@ -42,9 +42,22 @@ order: 25
 ---
 
 
-## 基本信息
+## Cloudflare
 
-###  Favicon 
+[Cloudflare](https://cloudflare.com/) 管理（添加）域名：
+
+1. 添加域名到 CloudFlare
+
+2. 在域名提供商处修改 nameservers，参照：
+- dale.ns.cloudflare.com
+- jean.ns.cloudflare.com
+
+参照教程：[将域名托管到 Cloudflare](https://aisparkedu.com/kb/domain-cloudflare-hosting-guide)
+
+
+---
+
+##  Favicon 
 
  Favicon Generator: https://favicon.io/
 

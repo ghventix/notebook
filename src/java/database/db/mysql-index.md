@@ -31,15 +31,15 @@ title:  索引及优化
 ::: info 常见的可作为索引的数据结构
 #### 1. 数组和链表
 
-![](https://image.ventix.top/java/image-20220324204029868.png)
+![](https://image.2028598.xyz/java/image-20220324204029868.png)
 
 #### 2. hash表
 
-![](https://image.ventix.top/java/image-20220324205314504.png)
+![](https://image.2028598.xyz/java/image-20220324205314504.png)
 
 #### 3. 二叉树
 
-![](https://image.ventix.top/java/image-20220324204347069.png)
+![](https://image.2028598.xyz/java/image-20220324204347069.png)
 
 - 可以适当的帮助我们提高查询单个值的效率
 - 可以适当的帮助我们提高查询范围值的效率
@@ -51,11 +51,11 @@ title:  索引及优化
 
 #### 4. B树和B+树
 
-![](https://image.ventix.top/java/image-20220324204721606.png)
+![](https://image.2028598.xyz/java/image-20220324204721606.png)
 
 <br/>
 
-![](https://image.ventix.top/java/image-20220324204910192.png)
+![](https://image.2028598.xyz/java/image-20220324204910192.png)
 
 :::
 
@@ -340,12 +340,12 @@ MySQL支持多种存储引擎。其中最常用的两种存储引擎是 InnoDB �
 ::: info MySQL存储引擎：InnoDB和MyISAM
 #### InnoDB索引
 
-![](https://image.ventix.top/java/image-20220325121029629.png)
+![](https://image.2028598.xyz/java/image-20220325121029629.png)
 
 
 #### MyISAM索引
 
-![](https://image.ventix.top/java/image-20220325121053355.png)
+![](https://image.2028598.xyz/java/image-20220325121053355.png)
 
 :::
 
@@ -706,15 +706,15 @@ innodb这样的策略是在 `可能导致回表` 和 `必然进行IO 之中的�
 
 
 
-![](https://image.ventix.top/java/image-20220326090301653.png)
+![](https://image.2028598.xyz/java/image-20220326090301653.png)
 
 
 
-![](https://image.ventix.top/java/image-20220326090335787.png)
+![](https://image.2028598.xyz/java/image-20220326090335787.png)
 
 
 
-![](https://image.ventix.top/java/image-20220326090348362.png)
+![](https://image.2028598.xyz/java/image-20220326090348362.png)
 
 
 

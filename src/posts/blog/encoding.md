@@ -46,7 +46,7 @@ order: 55
 
 **R进制�** 逢R进一
 
-<img src="https://image.ventix.top/img01/202101101501800.png" alt="" style="zoom:50%;" />
+<img src="https://image.2028598.xyz/img01/202101101501800.png" alt="" style="zoom:50%;" />
 
 
 ### 3. 进制转换
@@ -61,7 +61,7 @@ order: 55
 
 2. 十进制转换为R进制（除基取余-倒序法、乘基取整-顺序法）
 
-<img src="https://image.ventix.top/img01/202101101501517.png" alt="" style="zoom:50%;" />
+<img src="https://image.2028598.xyz/img01/202101101501517.png" alt="" style="zoom:50%;" />
 
 3. 二进制、八进制、十六进制相互转换（位段转换法）
 
@@ -70,7 +70,7 @@ order: 55
 | 001  | 010  | 011  | 100  | 101  | 110  | 111  |      |      |      |      |      |      |      |      |
 | 0001 | 0010 | 0011 | 0100 | 0101 | 0110 | 0111 | 1000 | 1001 | 1010 | 1011 | 1100 | 1101 | 1110 | 1111 |
 
-![](https://image.ventix.top/img01/202101101502032.png)
+![](https://image.2028598.xyz/img01/202101101502032.png)
 
 ### 4. 补码
 
